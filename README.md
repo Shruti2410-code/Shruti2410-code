@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="./header.svg" alt="Shruti Prajapati - Java and Spring Boot Developer" width="100%" />
+  <img src="./header.svg?v=3" alt="Shruti Prajapati - Java and Spring Boot Developer" width="100%" />
 </p>
 
 ---
@@ -29,7 +29,7 @@
     </td>
     <td align="center" valign="top" width="50%">
       <a href="https://www.geeksforgeeks.org/profile/shrutiprajapati104">
-        <img src="./gfg-card.svg" alt="shrutiprajapati104 GFG Stats" width="100%" />
+        <img src="./gfg-card.svg?v=2" alt="shrutiprajapati104 GFG Stats" width="100%" />
       </a>
     </td>
   </tr>
